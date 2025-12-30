@@ -8,7 +8,6 @@ import Download from "./sections/Download.jsx";
 import Footer from "./sections/Footer.jsx";
 
 const App = () => {
-  // console.log()
   return (
     <main className="overflow-hidden">
       <Header />
